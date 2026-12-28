@@ -402,7 +402,7 @@ Delete or comment out the [`.github/workflows/render-cv.yml`](../.github/workflo
 
 ## Modifying the user and repository information
 
-The user and repository information is defined in [\_data/repositories.yml](../_data/repositories.yml). You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
+The user and repository information is defined in `_data/repositories.yml`. You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
 
 ### Configuring external service URLs
 
@@ -562,7 +562,7 @@ To create a new collection, follow these steps. We will create a `courses` colle
 
 3. **Create a landing page for your collection**
 
-   Add a Markdown file in `_pages/` (e.g., `courses.md`) that will serve as the main page for your collection. You can use [\_pages/projects.md](../_pages/projects.md) or [\_pages/books.md](../_pages/books.md) as a template and adapt it for your needs.
+   Add a Markdown file in `_pages/` (e.g., `courses.md`) that will serve as the main page for your collection. You can use [\_pages/projects.md](../_pages/projects.md) or `_pages/books.md` as a template and adapt it for your needs.
 
    In your landing page, access your collection using the `site.COLLECTION_NAME` variable:
 
@@ -1375,7 +1375,7 @@ You can also:
 
 To remove the repositories, you can:
 
-- delete the repositories page [\_pages/repositories.md](../_pages/repositories.md)
+- delete the repositories page `_pages/repositories.md`
 - in `v1.x`, repository rendering includes are gem-owned and not present as starter-local files to delete
 
 ### You can also remove pages through commenting out front-matter blocks
